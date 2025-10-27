@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>GitHub 签到系统</title>
+    <style>
+        .container { max-width: 800px; margin: 20px auto; padding: 0 20px; }
+        #signForm { margin-bottom: 30px; }
+        input, textarea, button { margin: 5px 0; padding: 8px; width: 100%; box-sizing: border-box; }
+        button { background: #0969da; color: white; border: none; cursor: pointer; }
+        #signRecords { margin-top: 20px; }
+        .record-item { border: 1px solid #eee; padding: 10px; margin: 10px 0; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>签到系统</h1>
+        <!-- 签到表单 -->
+        <div id="signForm">
+            <input type="text" id="username" placeholder="请输入你的名字/昵称" required>
+            <textarea id="remark" placeholder="可选：添加备注（如‘今日完成学习’）"></textarea>
+            <button onclick="submitSign()">提交签到</button>
+            <p id="signMsg"></p> <!-- 签到结果提示 -->
+        </div>
+
+        <!-- 历史签到记录 -->
+        <div id="signRecords">
+            <h3>历史签到记录</h3>
+            <div id="recordsList"></div> <!-- 记录渲染区域 -->
+        </div>
+    </div>
+
+    <script src="js/sign.js"></script> <!-- 核心逻辑文件 -->
+</body>
+</html>
